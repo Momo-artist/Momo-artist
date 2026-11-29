@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>巫詠嫻 MoMo｜作品</title>
+<meta content="巫詠嫻 MoMo 的作品頁" property="og:title"/>
+<meta content="website" property="og:type"/>
+<meta content="澳門綜合媒材藝術家。以流動線條與夢幻色彩描繪女性內心細微的一刻——八幅作品，一次看完。" property="og:description"/>
+<meta content="巫詠嫻 MoMo" property="og:site_name"/>
+<meta content="巫詠嫻 MoMo 的作品頁｜澳門綜合媒材藝術。八幅作品：永恆生命花園、思覺失調、蝴蝶花、甜蜜的家等。" name="twitter:title"/>
+<meta content="澳門綜合媒材藝術家。以流動線條與夢幻色彩描繪女性內心細微的一刻——八幅作品，一次看完。" name="twitter:description"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<style>
+:root{--ink:#332e48;--ink-2:#6a6486;--ink-3:#9a95b0;--violet:#8b7bb5;--violet-soft:#ece8f7;
+--gold:#d9ab3f;--paper:#fcfbfe;--line:#ece9f4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC","WenQuanYi Micro Hei",sans-serif;
+background:var(--paper);color:var(--ink);line-height:1.9;-webkit-font-smoothing:antialiased}
+::selection{background:var(--violet-soft)}
+img{display:block;max-width:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+.hero{position:relative;text-align:center;padding:0 0 44px}
+.hero-bg{position:relative;height:min(48vw,320px);overflow:hidden}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.hero-bg::after{content:"";position:absolute;inset:0;
+background:linear-gradient(180deg,rgba(252,251,254,.32) 0%,rgba(252,251,254,.10) 45%,rgba(252,251,254,.95) 100%)}
+.hero-in{position:relative;margin-top:-58px;z-index:2}
+.name{font-size:clamp(30px,6.4vw,50px);font-weight:600;letter-spacing:.2em;
+text-shadow:0 2px 20px rgba(255,255,255,.98),0 0 8px rgba(255,255,255,.95)}
+.alias{display:inline-block;margin-top:14px;padding:6px 20px;font-size:12.5px;letter-spacing:.3em;
+color:var(--violet);background:rgba(255,255,255,.82);border:1px solid var(--violet-soft);
+border-radius:999px;backdrop-filter:blur(3px)}
+.tagline{margin-top:20px;font-size:14.5px;color:var(--ink-2)}
+.tagline span{display:block;font-size:13px;color:var(--ink-3);margin-top:4px}
+.tagline .en{letter-spacing:.04em}
+section{padding:56px 0}
+section:nth-child(even){background:#fff}
+h2{font-size:21px;font-weight:600;letter-spacing:.34em;text-align:center}
+.h2-sub{text-align:center;font-size:11px;letter-spacing:.3em;color:var(--ink-3);margin-top:8px}
+.rule{width:44px;height:2px;background:var(--violet);margin:16px auto 34px;opacity:.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:30px}
+.work{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+transition:transform .35s ease,box-shadow .35s ease}
+.work.wide{grid-column:1/-1}
+.work:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(90,76,140,.14)}
+.frame{position:relative;display:block;background:var(--violet-soft);overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.work:hover .frame img{transform:scale(1.04)}
+.zoom{position:absolute;right:12px;bottom:12px;width:30px;height:30px;border-radius:50%;
+background:rgba(255,255,255,.9);color:var(--violet);display:grid;place-items:center;
+font-size:15px;line-height:1;opacity:0;transition:opacity .3s ease}
+.work:hover .zoom{opacity:1}
+figcaption{padding:16px 18px 18px}
+.t{font-size:16.5px;font-weight:600;letter-spacing:.06em}
+.t .en{display:block;font-size:11.5px;font-weight:400;color:var(--ink-3);letter-spacing:.1em;margin-top:3px}
+.m{font-size:11.5px;color:var(--ink-3);margin-top:9px;line-height:1.7}
+.tag{display:inline-block;margin-top:11px;padding:3px 12px;font-size:11px;letter-spacing:.14em;
+border-radius:999px;border:1px solid var(--gold);color:#a87d18;background:#fdf6e4}
+.tag.collected{border-color:#b9cfae;color:#4e7348;background:#f0f6ec}
+.about{max-width:720px;margin:0 auto}
+.about p{font-size:14.5px;color:var(--ink-2);margin-bottom:16px;text-align:center}
+.about p .en{display:block;font-size:13px;color:var(--ink-3);margin-top:6px;line-height:1.85}
+.edu{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
+.edu span{font-size:12px;color:var(--violet);background:#fff;border:1px solid var(--violet-soft);
+padding:6px 14px;border-radius:999px}
+.contact{max-width:600px;margin:0 auto;text-align:center}
+.contact .lead{font-size:14.5px;color:var(--ink-2);margin-bottom:24px}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;font-size:13.5px;
+text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--violet-soft);
+border-radius:999px;transition:all .28s ease}
+.btn:hover{background:var(--violet);color:#fff;border-color:var(--violet);transform:translateY(-2px)}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.primary:hover{background:var(--violet);border-color:var(--violet)}
+.note{margin-top:20px;font-size:11.5px;color:var(--ink-3)}
+footer{text-align:center;padding:38px 24px 46px;border-top:1px solid var(--line);
+font-size:12px;color:var(--ink-3);line-height:2}
+footer .en{display:block;font-size:11px;letter-spacing:.04em}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+@media(max-width:560px){.wrap{padding:0 16px}section{padding:44px 0}
+.hero-in{margin-top:-46px}.grid{gap:20px}.frame{aspect-ratio:1/1!important}}
+.contact .emailcopy{margin:16px 0 0;font-size:13px;line-height:1.9;color:#6b6560;}
+.contact .emailcopy #eml{display:inline-block;margin:6px 0 4px;padding:7px 14px;border:1px dashed #c9b49a;border-radius:999px;background:#faf6f0;font:600 15px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.3px;color:#4a443e;cursor:pointer;-webkit-user-select:all;user-select:all;}
+.contact .emailcopy #cpt{display:block;font-size:11px;font-style:normal;color:#a8a19a;letter-spacing:.5px;}
+</style>
+<link rel="canonical" href=""/>
+<meta content="澳門綜合媒材藝術家 MoMo 巫詠嫻的作品集——八幅原畫：永恆生命花園、思覺失調、蝴蝶花、甜蜜的家、戰爭與和平、不染之花。以流動線條與夢幻色彩描繪女性內心細微的一刻。" name="description"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots"/>
+<meta content="巫詠嫻, MoMo, 巫詠嫻 MoMo, 澳門藝術家, 澳門畫家, 綜合媒材, 當代藝術, 永恆生命花園, 思覺失調, 蝴蝶花, 甜蜜的家, 戰爭與和平, 不染之花, 澳門插畫, Macau artist" name="keywords"/>
+<meta content="https://www.zcool.com.cn/u/ZODgzODcyNDA=" property="og:url"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Person", "VisualArtsProfilePage"], "name": "巫詠嫻", "alternateName": ["MoMo", "巫詠嫻 MoMo"], "description": "澳門綜合媒材藝術家 MoMo 巫詠嫻，以流動線條與夢幻色彩描繪女性內心細微的一刻。", "knowsAbout": ["綜合媒材繪畫", "當代藝術", "夢幻現實主義", "女性內心主題"], "hasOccupation": {"@type": "Occupation", "name": "視覺藝術家", "occupationalCategory": "27-1013.00"}, "workLocation": {"@type": "Place", "name": "澳門", "address": {"@type": "PostalAddress", "addressLocality": "澳門", "addressCountry": "MO"}}, "nationality": {"@type": "Country", "name": "中國"}, "url": "", "sameAs": ["https://www.zcool.com.cn/u/ZODgzODcyNDA=", "https://www.facebook.com/share/19om6V1g4G/"], "image": ""}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "巫詠嫻 MoMo 的作品頁", "url": "", "description": "澳門綜合媒材藝術家巫詠嫻 MoMo 的作品集，共八幅：永恆生命花園、戰爭與和平、不染之花、蝴蝶花、思覺失調、甜蜜的家。", "author": {"@type": "Person", "name": "巫詠嫻"}, "hasPart": {"@type": "ItemList", "numberOfItems": 8, "itemListElement": [{"@type": "ImageObject", "@id": "#w1", "name": "永恆生命花園", "creator": {"@type": "Person", "name": "巫詠嫻"}, "contentLocation": {"@type": "Place", "name": "澳門"}}, {"@type": "ImageObject", "@id": "#w2", "name": "永恆生命花園 II", "creator": {"@type": "Person", "name": "巫詠嫻"}, "contentLocation": {"@type": "Place", "name": "澳門"}}, {"@type": "ImageObject", "@id": "#w3", "name": "戰爭與和平之戰爭", "creator": {"@type": "Person", "name": "巫詠嫻"}, "contentLocation": {"@type": "Place", "name": "澳門"}}, {"@type": "ImageObject", "@id": "#w4", "name": "戰爭與和平之和平", "creator": {"@type": "Person", "name": "巫詠嫻"}, "contentLocation": {"@type": "Place", "name": "澳門"}}, {"@type": "ImageObject", "@id": "#w5", "name": "不染之花", "creator": {"@type": "Person", "name": "巫詠嫻"}, "contentLocation": {"@type": "Place", "name": "澳門"}}, {"@type": "ImageObject", "@id": "#w6", "name": "蝴蝶花", "creator": {"@type": "Person", "name": "巫詠嫻"}, "contentLocation": {"@type": "Place", "name": "澳門"}}, {"@type": "ImageObject", "@id": "#w7", "name": "思覺失調", "creator": {"@type": "Person", "name": "巫詠嫻"}, "contentLocation": {"@type": "Place", "name": "澳門"}}, {"@type": "ImageObject", "@id": "#w8", "name": "甜蜜的家", "creator": {"@type": "Person", "name": "巫詠嫻"}, "contentLocation": {"@type": "Place", "name": "澳門"}}]}}</script>
+</head>
+<body>
+<header class="hero">
+<div class="hero-bg"><img alt="巫詠嫻 MoMo《永恆生命花園》" src="img/w01.jpg"/></div>
+<div class="hero-in wrap">
+<div class="name">巫詠嫻 MoMo</div>
+<div class="alias">綜合媒材藝術家 · MIXED MEDIA ARTIST</div>
+<p class="tagline">以綜合媒材描繪女性細膩的情感與內在的寧靜
+      <span>每一個影子，都有自己的顏色
+        <span class="en">Every shadow has its own colour.</span>
+</span>
+</p>
+</div>
+</header>
+<section>
+<div class="wrap">
+<h2>作 品</h2>
+<div class="h2-sub">SELECTED WORKS</div>
+<div class="rule"></div>
+<div class="grid">
+<figure class="work wide reveal">
+<a aria-label="永恆生命花園 放大" class="frame" href="img/w02.jpg" rel="noopener" style="aspect-ratio:16/10" target="_blank">
+<img alt="巫詠嫻 MoMo《永恆生命花園》" loading="eager" src="img/w03.jpg" title="永恆生命花園"/>
+<span class="zoom">＋</span>
+</a>
+<figcaption>
+<div class="t">永恆生命花園<span class="en">Eternal Garden of Life</span></div>
+<div class="m">綜合媒材 · 圓形畫板四聯 · Mixed media, 4 round panels</div>
+<span class="tag collected">已收藏</span>
+</figcaption>
+</figure>
+<figure class="work reveal">
+<a aria-label="十月玫瑰 放大" class="frame" href="img/w04.jpg" rel="noopener" style="aspect-ratio:1/1" target="_blank">
+<img alt="巫詠嫻 MoMo《十月玫瑰》" loading="lazy" src="img/w05.jpg" title="十月玫瑰"/>
+<span class="zoom">＋</span>
+</a>
+<figcaption>
+<div class="t">十月玫瑰<span class="en">October Rose</span></div>
+<div class="m">綜合媒材 · Mixed media · 60×80cm · 2025</div>
+</figcaption>
+</figure>
+<figure class="work reveal">
+<a aria-label="戰爭與和平之戰爭 放大" class="frame" href="img/w06.jpg" rel="noopener" style="aspect-ratio:1/1" target="_blank">
+<img alt="巫詠嫻 MoMo《戰爭與和平之戰爭》" loading="lazy" src="img/w07.jpg" title="戰爭與和平之戰爭"/>
+<span class="zoom">＋</span>
+</a>
+<figcaption>
+<div class="t">戰爭與和平之戰爭<span class="en">War</span></div>
+<div class="m">綜合媒材 · Mixed media · 尺寸待補</div>
+</figcaption>
+</figure>
+<figure class="work reveal">
+<a aria-label="戰爭與和平之和平 放大" class="frame" href="img/w08.jpg" rel="noopener" style="aspect-ratio:1/1" target="_blank">
+<img alt="巫詠嫻 MoMo《戰爭與和平之和平》" loading="lazy" src="img/w09.jpg" title="戰爭與和平之和平"/>
+<span class="zoom">＋</span>
+</a>
+<figcaption>
+<div class="t">戰爭與和平之和平<span class="en">Peace</span></div>
+<div class="m">綜合媒材 · Mixed media · 尺寸待補</div>
+</figcaption>
+</figure>
+<figure class="work reveal">
+<a aria-label="不染之花 放大" class="frame" href="img/w10.jpg" rel="noopener" style="aspect-ratio:1/1" target="_blank">
+<img alt="巫詠嫻 MoMo《不染之花》" loading="lazy" src="img/w11.jpg" title="不染之花"/>
+<span class="zoom">＋</span>
+</a>
+<figcaption>
+<div class="t">不染之花<span class="en">The Unstained Bloom</span></div>
+<div class="m">綜合媒材 · Mixed media · 尺寸待補</div>
+</figcaption>
+</figure>
+<figure class="work reveal">
+<a aria-label="蝴蝶花 放大" class="frame" href="img/w12.jpg" rel="noopener" style="aspect-ratio:1/1" target="_blank">
+<img alt="巫詠嫻 MoMo《蝴蝶花》" loading="lazy" src="img/w13.jpg" title="蝴蝶花"/>
+<span class="zoom">＋</span>
+</a>
+<figcaption>
+<div class="t">蝴蝶花<span class="en">Butterfly Flowers</span></div>
+<div class="m">綜合媒材 · Mixed media · 尺寸待補</div>
+</figcaption>
+</figure>
+<figure class="work reveal">
+<a aria-label="思覺失調 放大" class="frame" href="img/w14.jpg" target="_blank" rel="noopener">
+    <img src="img/w15.jpg" alt="思覺失調 放大" title="思覺失調 放大">
+    <span class="zoom">＋</span>
+</a>
+<figcaption>
+<div class="t">思覺失調<span class="en">Schizophrenia</span></div>
+<div class="m">綜合媒材 · Mixed media · 尺寸待補</div>
+</figcaption>
+</figure>
+<figure class="work wide reveal">
+<a aria-label="甜蜜的家 放大" class="frame" href="img/w16.jpg" rel="noopener" style="aspect-ratio:16/10" target="_blank">
+<img alt="巫詠嫻 MoMo《甜蜜的家》" loading="lazy" src="img/w17.jpg" title="甜蜜的家"/>
+<span class="zoom">＋</span>
+</a>
+<figcaption>
+<div class="t">甜蜜的家<span class="en">Sweet Home</span></div>
+<div class="m">綜合媒材 · 橢圓畫布 · Mixed media, oval canvas · 尺寸待補</div>
+</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>關 於</h2>
+<div class="rule"></div>
+<div class="about reveal">
+<p>1984 年生於香港，十五歲赴英國留學，先後就讀法爾茅斯藝術與設計學院（Falmouth College of Arts and Design）基礎課程，以及普利茅斯大學（University of Plymouth）插畫系，2005 年畢業，現居澳門創作。
+        <span class="en">Born in Hong Kong in 1984. At fifteen she moved to the UK to study, first completing the Foundation course at Falmouth College of Arts and Design, then Illustration at the University of Plymouth, graduating in 2005. She now lives and works in Macao.</span>
+</p>
+<p>作品多以綜合媒材完成，擅長以流動的線條、夢幻的色彩，描繪女性內心細微而難以言說的一刻。希望觀者能在繁忙之中，於畫前停留片刻。
+        <span class="en">Working mostly in mixed media, she uses flowing lines and dreamlike colour to capture the quiet, hard-to-name moments of a woman's inner world — inviting viewers to pause for a while amid the rush of daily life.</span>
+</p>
+<div class="edu">
+<span>University of Plymouth · Illustration · 2005</span>
+<span>Falmouth College of Arts and Design · Foundation</span>
+<span>澳門 Macao</span>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>聯 絡</h2>
+<div class="rule"></div>
+<div class="contact reveal">
+<p class="lead">歡迎收藏查詢、展覽與合作邀約<br/>Welcome enquiries on collecting, exhibitions and collaboration</p>
+<div class="links">
+<a class="btn primary" href="https://www.facebook.com/share/19om6V1g4G/" rel="noopener" target="_blank">Facebook 專頁</a>
+<a class="btn" href="mailto:kittenzface3@gmail.com?subject=%E6%94%B6%E8%97%8F%E6%9F%A5%E8%A9%A2%EF%BC%8FEnquiry">電郵 Email</a>
+<a class="btn" href="https://www.zcool.com.cn/u/ZODgzODcyNDA=" rel="noopener" target="_blank">站酷 ZCOOL</a>
+</div>
+<p class="emailcopy">開唔到郵件？長撳複製電郵地址<br/><span id="eml" onclick="cp()">kittenzface3@gmail.com</span><i id="cpt">撳一下複製 · tap to copy</i></p>
+<p class="note">電話與 Instagram 待補 · Phone &amp; Instagram to be added</p>
+</div>
+</div>
+</section>
+<footer>
+  © 2026 巫詠嫻 MoMo　·　作品版權所有，未經授權請勿轉載
+  <span class="en">© 2026 巫詠嫻 MoMo. All artwork rights reserved. Please do not reproduce without permission.</span>
+</footer>
+<script>var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});function cp(){var t=document.getElementById("eml").innerText.trim(),i=document.getElementById("cpt");var f=function(){i.textContent="已複製！copied ✓";setTimeout(function(){i.textContent="撳一下複製 · tap to copy"},1800);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(f,f);}else{var r=document.createRange();r.selectNode(document.getElementById("eml"));var s=window.getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");f();}catch(e){}s.removeAllRanges();}}
+</script>
+</body>
+</html>
